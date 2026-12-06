@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="DaybookTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#160F18</item>
+        <item name="android:colorAccent">#FFD2A5</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#160F18</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:navigationBarColor">#160F18</item>
+    </style>
+</resources>
